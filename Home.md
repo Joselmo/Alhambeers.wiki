@@ -1,1 +1,41 @@
-Welcome to the Alhambeers wiki!
+#Alhambeers
+#####Hackathon Inwatch 2015
+###### PTS, Granada
+
+##Introducción
+En este proyecto, desarrollado para el dispositivo InWatch de Global InDevices, pretendemos crear una aplicación innovadora para un dispositivo wearable orientado al campo  de la ehealth.
+###La idea
+En la reunión de equipo surgieron diferentes ideas acerca de la aplicación que fuera más atractiva para el público, que marcara la diferencia con el resto de equipos.
+Control de zona segura, localización y un aviso de socorro fueron lo principales temas, nos parecieron idóneos para un dispositivo de bolsillo, ademas de ser perfecto para las características del dispositivo que nos presentaron.
+
+### El dipositivo
+![InWatch](http://inwatchz.com/assets/site/img/gal/IMG_1837.jpg)
+
+|Característica||
+|--------|--------|
+|Sim Compatability	|YES|
+|Base Materials	|Aluminium Metal Housing, Ceramic Cover|
+|Watch Face	|Gorilla Glass|
+|Connectivity	|SIM/WIFI/BT 4.0/ GPS|
+|Camera	5 mp; |720P HD video recording|
+|Water Resistant Level	|Splash Resistant|
+|Display	|1.6" 240x240 MiraVision TFT Touchscreen|
+|Color Options	|Yes|
+|Battery	7 Day Standby|
+|Compatibility	|Perfect Sync|
+|Operating System	|Android 4.4|
+|Processor	|28 nan ARM Cortex A7 duel core 1.2 gHz|
+|Memory	|4 GB + 1GB RAM|
+|Sensors	16-Axis Sensor, idle gravity, terrestrial magnatism, gyroscopic sensor|
+|Charging	|Proprietary Technology|
+|Auto-Adjust Backlight	|Yes- 240x240 Semi Transparent Reflecting TFT|
+|Vibration	|Yes|
+|Voice Control	|Yes|
+|Gesture Control	|No|
+|Bone Conductivity "Speaker"	|No|
+|Speaker	|Yes|
+|Mic	|Yes|
+|Cloud Data	|Yes|
+|Health Tracking Features	|Yes|
+|Members Area	|No|
+|Changeable Accessories	|Yes|
