@@ -21,7 +21,7 @@
 ##Introducción
 En este proyecto, desarrollado para el dispositivo InWatch de Global InDevices, pretendemos crear una aplicación innovadora para un dispositivo wearable orientado al campo  de la e-health.
 ###La idea
-En la reunión de equipo surgieron diferentes ideas acerca de la aplicación que fuera más atractiva para el público, que marcara la diferencia con el resto de equipos.
+En la reunión de equipo surgieron diferentes ideas acerca de la aplicación, persiguiendo que fueran más atractivas para el público, que marcara la diferencia con el resto de equipos.
 Control de zona segura, localización y un aviso de socorro fueron los principales temas, nos parecieron idóneos para un dispositivo de muñeca, además de ser perfecto para las características del dispositivo que nos presentaron.
 
 ### El dispositivo
