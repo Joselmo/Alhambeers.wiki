@@ -3,19 +3,26 @@
 ###### PTS, Granada
 
 ##Miembros del equipo
-![Esteban](https://avatars0.githubusercontent.com/u/1193771?v=3&s=160)	![](https://avatars1.githubusercontent.com/u/5542946?v=3&s=160) ![](https://avatars3.githubusercontent.com/u/11088327?v=3&s=160)![](hhttps://avatars0.githubusercontent.com/u/11088321?v=3&s=160)![](https://avatars3.githubusercontent.com/u/3042380?v=3&s=160)
-
-#####Esteban Dorado	Roldan  Michaëlle López Eudaric 
+![Esteban](https://avatars0.githubusercontent.com/u/1193771?v=3&s=100)
+#####Esteban Dorado Roldan
+![Mika](https://avatars1.githubusercontent.com/u/5542946?v=3&s=100)
+#####Michaëlle López Eudaric
+![Elena](https://avatars3.githubusercontent.com/u/11088327?v=3&s=100)
+#####Elena María Gómez Rios
+![Jose](https://avatars0.githubusercontent.com/u/11088321?v=3&s=100)
+#####Jose Luis Martinez Ortiz
+![Fran](https://avatars3.githubusercontent.com/u/3042380?v=3&s=100)
+#####Francisco Jesús Ruiz López
 
 
 
 
 
 ##Introducción
-En este proyecto, desarrollado para el dispositivo InWatch de Global InDevices, pretendemos crear una aplicación innovadora para un dispositivo wearable orientado al campo  de la ehealth.
+En este proyecto, desarrollado para el dispositivo InWatch de Global InDevices, pretendemos crear una aplicación innovadora para un dispositivo wearable orientado al campo  de la e-health.
 ###La idea
 En la reunión de equipo surgieron diferentes ideas acerca de la aplicación que fuera más atractiva para el público, que marcara la diferencia con el resto de equipos.
-Control de zona segura, localización y un aviso de socorro fueron lo principales temas, nos parecieron idóneos para un dispositivo de bolsillo, ademas de ser perfecto para las características del dispositivo que nos presentaron.
+Control de zona segura, localización y un aviso de socorro fueron los principales temas, nos parecieron idóneos para un dispositivo de muñeca, ademas de ser perfecto para las características del dispositivo que nos presentaron.
 
 ### El dipositivo
 ![InWatch](http://inwatchz.com/assets/site/img/gal/IMG_1837.jpg)
