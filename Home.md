@@ -2,6 +2,15 @@
 #####Hackathon Inwatch 2015
 ###### PTS, Granada
 
+##Miembros del equipo
+![Esteban](https://avatars0.githubusercontent.com/u/1193771?v=3&s=160)	![](https://avatars1.githubusercontent.com/u/5542946?v=3&s=160) ![](https://avatars3.githubusercontent.com/u/11088327?v=3&s=160)![](hhttps://avatars0.githubusercontent.com/u/11088321?v=3&s=160)![](https://avatars3.githubusercontent.com/u/3042380?v=3&s=160)
+
+#####Esteban Dorado	Roldan  Michaëlle López Eudaric 
+
+
+
+
+
 ##Introducción
 En este proyecto, desarrollado para el dispositivo InWatch de Global InDevices, pretendemos crear una aplicación innovadora para un dispositivo wearable orientado al campo  de la ehealth.
 ###La idea
