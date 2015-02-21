@@ -8,7 +8,7 @@
 ![Mika](https://avatars1.githubusercontent.com/u/5542946?v=3&s=100)
 #####Michaëlle López Eudaric
 ![Elena](https://avatars3.githubusercontent.com/u/11088327?v=3&s=100)
-#####Elena María Gómez Rios
+#####Elena María Gómez Ríos
 ![Jose](https://avatars0.githubusercontent.com/u/11088321?v=3&s=100)
 #####Jose Luis Martinez Ortiz
 ![Fran](https://avatars3.githubusercontent.com/u/3042380?v=3&s=100)
@@ -22,9 +22,9 @@
 En este proyecto, desarrollado para el dispositivo InWatch de Global InDevices, pretendemos crear una aplicación innovadora para un dispositivo wearable orientado al campo  de la e-health.
 ###La idea
 En la reunión de equipo surgieron diferentes ideas acerca de la aplicación que fuera más atractiva para el público, que marcara la diferencia con el resto de equipos.
-Control de zona segura, localización y un aviso de socorro fueron los principales temas, nos parecieron idóneos para un dispositivo de muñeca, ademas de ser perfecto para las características del dispositivo que nos presentaron.
+Control de zona segura, localización y un aviso de socorro fueron los principales temas, nos parecieron idóneos para un dispositivo de muñeca, además de ser perfecto para las características del dispositivo que nos presentaron.
 
-### El dipositivo
+### El dispositivo
 ![InWatch](http://inwatchz.com/assets/site/img/gal/IMG_1837.jpg)
 
 |Característica||
@@ -55,3 +55,16 @@ Control de zona segura, localización y un aviso de socorro fueron los principal
 |Health Tracking Features	|Yes|
 |Members Area	|No|
 |Changeable Accessories	|Yes|
+
+##API's y recursos
+
+Para realizar el proyecto usaremos android 4.4.2, api 19 de google. Un frame responsive, usando material design del nuevo android 5.0.
+Potenciaremos en todo momento el usar el mínimo de métodos de entrada, ya que al ser una pantalla pequeña la configuración tediosa puede llevar al usuario a errores y a desechar la aplicación.
+
+
+##Mejoras
+- Bloqueo de la configuración mediante tags NFC o QR
+- Sensor cardíaco para detección de infartos
+- Acelerómetro para detectar caídas
+- Sensor para detectar la saturación en la sangre
+- Monitorización remota mediante aplicación web
