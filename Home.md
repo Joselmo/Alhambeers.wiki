@@ -68,3 +68,15 @@ Potenciaremos, en todo momento, la experiencia de usuario (UX) y una interfaz (U
 - Acelerómetro para detectar caídas
 - Sensor para detectar la saturación en la sangre
 - Monitorización remota mediante aplicación web
+
+
+##Resources
+MaterialDesignLibrary by navasmdc
+Material-design-icons by Google
+
+##Funcionalidades
+- Localización del dispositivo vía web
+- Elección de una zona segura con alerta si se sale de ella
+- Botón del pánico
+- Envío de la localización a un servidor remoto
+- Bloqueo de la configuración mediante QR
